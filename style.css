@@ -1,0 +1,232 @@
+:root{
+    --verde-scuro: #053225;   /* text, nav, footer */
+    --verde-bg: #CADBC0;   /* main background */
+    --rosa-scuro: #764248;  /* CTAs */
+    --rosa-chiaro: #DC9596;  /* cards, highlights */
+    --verde-salvia: #6D9F71;  /* icons, dividers, shapes */
+}
+
+/*******************   generale     ****************/
+section{
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+*{
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #F9F9F6;
+    background-image: url(img/bg-long.svg);
+    background-repeat: repeat-y;
+}
+
+@media screen and (min-width:768px){
+   body{
+     background-position: center center;
+   }
+}
+
+/*********** tipografia ************/
+h1, h2, h3, h5, h6 {
+  font-family: "Philosopher", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+p, li{
+  font-family: "Mulish", sans-serif;
+  font-optical-sizing: auto;
+  font-size: 1.5rem;
+  font-weight: 500;
+}
+
+h1{
+    font-size: 7rem;
+    line-height: 1;
+}
+
+h2{
+    font-size: 2.5rem;
+}
+
+h3{
+    font-family: "Philosopher", sans-serif;
+    font-weight: 400;
+    font-style: italic;
+    font-size: 1.6rem;
+}
+
+h4{
+    font-family: "Mulish", sans-serif;
+    font-size: 2rem;
+    color: var(--verde-scuro);
+}
+
+
+
+.philosopher-regular {
+  font-family: "Philosopher", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.philosopher-regular-italic {
+  font-family: "Philosopher", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.philosopher-bold-italic {
+  font-family: "Philosopher", sans-serif;
+  font-weight: 700;
+  font-style: italic;
+}
+
+/***********c cta **********/
+.cta, .cta a{
+    text-transform: uppercase;
+    font-size: 1.5rem;
+    font-family: "Mulish", sans-serif;
+    text-decoration: none;
+}
+
+.cta-rosa-1{
+    color: white;
+    background-color: var(--rosa-scuro);
+    padding: 15px;
+     transition: all 0.5s;
+}
+
+.cta-rosa-1:hover{
+    background-color: var(--rosa-chiaro);
+    color: var(--rosa-scuro);
+}
+
+.cta-rosa-1:first-of-type{
+    padding-left: 30px;
+    padding-right: 30px;
+    border-radius: 10px 20px 30px 50px;
+}
+
+.cta-rosa-1:first-of-type:hover{
+    border-radius: 30px 10px 50px 40px;
+    transition: all 0.5s;
+}
+
+.cta-rosa-1:nth-of-type(2){
+    padding-left: 30px;
+    padding-right: 30px;
+    border-radius: 40px 30px 20px 10px;
+}
+
+.cta-rosa-1:nth-of-type(2):hover{
+    border-radius: 40px 20px 30px 20px;
+
+}
+
+
+/*********** hero **************/
+#hero{
+    /**height: 100vh;**/
+    color: var(--verde-scuro);
+}
+
+#hero h2{
+    margin-bottom: 60px;
+}
+
+
+/********** about **********/
+#about{
+    height: 100%;
+    /**background-image: url(img/about-bg.svg);**/
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: var(--verde-scuro);
+}
+
+.img-profilo{
+    width: 75%;
+}
+
+
+
+/******** ticker ********/
+
+.ticker-wrap {
+  width: 100%;
+  overflow: hidden;
+  height: 4rem;
+  background-color: var(--verde-scuro);
+}
+
+.ticker {
+  display: inline-flex;
+  align-items: center;
+  white-space: nowrap;
+  animation: ticker 40s linear infinite;
+  line-height: 4rem;
+}
+
+.ticker__item {
+  padding: 0 1rem;
+  font-size: 1rem;
+  color: white;
+}
+
+@keyframes ticker {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+
+/********* portfolio **********/
+.progetto{
+    border-radius: 50px;
+    box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+    padding: 25px;
+}
+
+.skill-progetto{
+    color: white;
+    background-color: var(--rosa-scuro);
+    padding:5px 15px;
+    font-size: 1rem;
+    border-radius: 50px;
+}
+
+a.link-dettagli{
+    color: var(--rosa-scuro);
+    font-size: 1.2rem;
+    text-align: right;
+}
+
+.progetto img {
+    border-radius: 25px;
+}
+
+
+/******* footer *********/
+footer{
+  background-color: var(--verde-scuro);
+  color: white;
+  padding:100px 0;
+}
+
+footer h4{
+  color: #ffffff;
+}
+
+footer p{
+  font-size: 1rem;
+}
+
+footer a{
+  color: var(--verde-bg);
+}
