@@ -1,0 +1,721 @@
+body{
+    padding:0;
+    margin:0;
+    color:#414141;
+}
+
+a{
+    text-decoration: none;
+}
+
+/**********************  TIPOGRAFIA *****************************/
+
+h1{
+    font-family: 'Josefin Sans', sans-serif;
+    font-size:64px;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+
+}
+
+h2{
+    font-family: 'Josefin Sans', sans-serif;
+    font-size:42px;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    line-height: 100%;
+}
+
+h3{
+    font-family: 'Josefin Sans', sans-serif;
+    font-size:24px;
+    font-weight: 600;
+}
+
+.pretitle{
+    font-family: 'Hind', sans-serif;
+    font-weight: 400;
+    text-transform: uppercase;
+}
+
+.subtitle{
+    font-family: 'Josefin Sans', sans-serif;
+    font-size:20px;
+    font-weight: 400;
+    text-transform: uppercase;
+}
+
+body{
+    font-family: 'Hind', sans-serif;
+    font-size:18px;
+    font-weight: 300;
+    line-height: 150%;
+}
+
+.strong{
+    font-weight: 500;
+}
+
+/**********************  COLORI  *********************/
+body{
+    color:#414141;
+}
+
+.bg-dark{
+    background-color: #3D1C2B;
+    color: #F0F9FC;
+}
+
+.bg-light{
+    background-color: #F0F9FC;
+}
+
+.bg-azzurro{
+    background-color: #0C7489;
+}
+
+.bg-viola{
+    background-color: #8E4162;
+    color: #F0F9FC;
+}
+
+.text-light{
+    color: #f0f9fc !important;;
+}
+
+.bg-light .pretitle{
+    color: #1099B5;
+}
+
+.bg-light h2, .bg-light h3{
+    color:#0C7489;
+}
+
+.bg-dark .pretitle{
+    color:#D39EB5;
+}
+
+.bg-dark h2, .bg-dark h3{
+    color:#B9678A;
+}
+
+/**********************  STRUTTURA **************************/
+/* section{
+    width:100vw;
+} */
+
+.page{
+    width:1024px;
+    margin-left:auto;
+    margin-right:auto;
+    padding-top:120px;
+    padding-bottom:120px;
+}
+
+@media only screen and (max-width:1200px){
+    .page{
+        width: 900px;
+    }
+} 
+
+.half{
+    width:50%;
+}
+
+.row{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.column{
+    display:flex;
+    flex-direction: column;
+}
+
+.gutter-dx{
+    margin-right:30px;
+}
+
+.gutter-sx{
+    margin-left:20px;
+}
+
+/*********************** HEADER - NAVBAR ********************/
+header{
+    background-color: #B9678A;
+    height: 100px;
+    width:100%;
+    -webkit-box-shadow:0px 4px 4px rgba(0, 0, 0, 0.25);
+    box-shadow:0px 4px 4px rgba(0, 0, 0, 0.25);
+    position:fixed;
+    top:0;
+    z-index: 1;
+}
+
+nav{
+    width:1024px;
+    margin-left:auto;
+    margin-right:auto;
+    height: 100px;
+    overflow: hidden;
+}
+
+nav ul{
+    box-sizing: border-box;
+    height:100px;
+    margin:0;
+    padding-bottom:20px;
+    padding-top: 20px;
+    
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: flex-end;
+}
+
+nav ul li{
+    display: inline-block;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color:#F0F9FC;
+    font-family: Hind, sans-serif;
+    box-sizing: border-box;
+    padding:0px;
+
+}
+
+nav ul li a.active{
+    color:#3D1C2B;
+    text-decoration: underline;
+    font-weight: 700;
+}
+
+nav ul li a:hover{
+    color:#3D1C2B;
+    
+}
+
+nav ul li.logo{
+    align-self: center;
+}
+
+.dropdown {
+    float: left;
+    overflow: hidden;
+  }
+
+  .dropdown .dropbtn {
+    font-size: 16px;  
+    border: none;
+    outline: none;
+    color: white;
+    padding: 14px 16px;
+    background-color: inherit;
+    font-family: inherit;
+    margin: 0;
+  }
+
+/******************* breadcrumbs **************/
+#breadcrumbs{
+    /* width: 100vw; */
+    height: 60px;
+    border-bottom: 0.5px solid #000000;
+}
+
+#breadcrumbs ul{
+    width: 1024px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0;
+}
+
+@media only screen and (max-width:1200px){
+    #breadcrumbs ul{
+        width:900px;
+    }
+}
+
+#breadcrumbs ul li{
+    display: inline-block;
+}
+
+#breadcrumbs ul > li:after {
+    content: " / ";
+    font-weight: 900;
+    padding: 0 10px 0 11px;
+    display: inline-block;
+    vertical-align: middle;
+    font-size: 18px;
+    opacity: .6;
+}
+
+#breadcrumbs ul > li:last-child:after {
+    border-right: 0;
+    content: "";
+    padding: 0;
+}
+
+/******************* prefooter + footer *******************/
+#prefooter{
+    height:100px;
+    background-image:linear-gradient(89.95deg, #0C7489 39.05%, #F0F9FC 39.05%, #F0F9FC 98.89%);
+}
+
+#prefooter h3{
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+#prefooter .page{
+    padding-top:0;
+    padding-bottom: 0;
+}
+
+#prefooter .bg-azzurro{
+    width:30%;
+    height:100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#prefooter .bg-light{
+    width:70%;
+    height:100px;
+    justify-content: space-between;
+    padding-left: 40px;
+}
+
+#prefooter .bg-light .button{
+    margin:0;
+}
+
+footer{
+    /* width:100vw; */
+    background-color:#8E4162;
+}
+
+footer .page{
+    padding-top:70px;
+    padding-bottom: 70px;
+    justify-content: space-between;
+}
+
+footer a{
+    color: #F0F9FC;
+}
+
+.footer-icons{
+    display: inline-block;
+}
+
+footer .page .row{
+    width:30%;
+    justify-content: space-around;
+}
+
+#dati{
+    height: 30px;
+}
+
+#dati .row{
+    justify-content: flex-end;
+}
+
+#dati .page{
+    padding:0;
+}
+
+#dati p{
+    margin:0 5px;
+}
+
+/***************** cta ***********************/
+.button{
+    box-sizing: border-box;
+    height:50px;
+    background-color: #1099B5;
+    border: 1px solid #1099B5;
+    border-radius:5px;
+    padding: 15px 40px;
+    width:200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-top:40px;
+}
+
+.button:hover, .btn:hover{
+    background: #C7E8F3;
+    border: 2px solid #1099B5;
+    border-radius: 5px;
+}
+
+.button:hover a, .btn:hover a{
+    color: #1099B5;
+}
+
+.button a, .btn a {
+    text-align: center;
+    text-transform: uppercase;
+    text-decoration: none;
+    color:#F0F9FC;
+}
+
+/*********************************** index ***************************/
+section.copertina_home{
+    background: url(images/copertina_home.jpg);
+    /* width:100vw; */
+    height:500px;
+    background-size: cover;
+    background-position: center;
+    margin-top:100px;
+}
+
+section.copertina_home h1{
+    margin-top:0;
+    color: #F0F9FC;
+    position: relative;
+    top:40%;
+}
+
+.tabellone{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.voto{
+    background-color: #000;
+    font-family: 'VT323';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 200px;
+    line-height: 200px;
+    color:#fff;
+    display:inline-block;
+    width:33%;
+    text-align: center;
+    vertical-align: middle;
+}
+
+/* .img-cta{
+    margin-right:20px;
+    opacity: 1;
+} */
+
+.img-cta img{
+    width: 30vw;
+}
+
+.img-cta:last-of-type{
+    margin-right: 0;
+}
+
+.fascia_cta{
+    padding:120px 0;
+    justify-content: space-evenly;   
+}
+
+.btn{
+    position: relative;
+    bottom: 110px;
+    margin:0 auto;
+    background-color: #1099B5;
+    border: 2px solid #1099B5;
+    border-radius:5px;
+    padding: 15px 40px;
+    width:200px;
+    box-sizing: border-box;
+    text-align: center;
+    visibility: hidden;
+}
+
+.img-cta:hover .btn{
+    visibility: visible;
+}
+
+/************************* about ****************/
+#copertina_about{
+    height: 200px;
+    background-color: #8E4162;
+    margin-top: 100px;
+    padding: 40px 0;
+}
+
+#copertina_about .page{
+    padding: 0;
+    align-items: center;
+}
+
+#intro_about img{
+    width:250px;
+}
+
+#intro_about .row{
+    justify-content: space-between;
+    text-align: center;
+    
+}
+
+#intro_about h2{
+    margin: 20px 0 0 0;
+}
+
+#linkinterni{
+    flex-wrap: wrap;
+}
+
+#linkinterni a{
+    color: #F0F9FC;
+    text-transform: uppercase;
+    font-size: 30px;
+    font-family:'Josefin Sans', sans-serif;
+    font-weight: 400;  
+}
+
+#linkinterni a:hover{
+    color:#D39EB5;
+}
+
+#linkinterni ul li{
+    display: inline-block;
+}
+
+#linkinterni .column{
+    align-items: center;
+}
+
+#linkinterni .row{
+    /* width: 100vw; */
+    justify-content: space-around;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+#linkinterni ul:first-of-type{
+    margin-bottom: 60px;
+}
+
+/* #biografia{
+    height:calc(100vh - 100px);
+    width: 100%;
+} */
+
+#biografia .page{
+    align-items: center;
+    height: 100vh;
+}
+
+.anno{
+    background-color: #fff;
+    width: 70px;
+    height: 50px;
+    border-radius: 50%;
+    border: 3px solid #8E4162;
+    color: #8E4162;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.colonna_bio{
+    max-width:400px;
+}
+
+#anno_uno p, #anno_due p{
+    max-width: 240px;
+}
+
+#anno_tre p, #anno_quattro p{
+    max-width: 300px;
+}
+
+#palmares .page{
+    align-items: center;
+}
+
+#podio{
+    justify-content: space-between;
+    align-items: flex-end;
+    width: 100%;
+}
+
+#oro, #argento, #bronzo{
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    width: 30%;
+}
+
+#argento{
+    background-color: #1099B5;
+    height: 430px;
+}
+
+#oro{
+    height: 500px;
+    background-color: #0C7489;
+}
+
+#bronzo{
+    height: 380px;
+    background-color: #12afce;
+}
+
+#podio span{
+    font-family: 'Josefin Sans', sans-serif;
+    font-style: normal;
+    font-weight: 600;
+    font-size: 80px;
+    line-height: 80px;
+}
+
+#carriera{
+    background-image:url(images/bg_carriera_1.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: right;
+}
+
+#carriera p{
+    max-width: 46%;
+}
+
+#avversarie{
+    background-image:url(images/bg_carriera2.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: right;
+    overflow: auto;
+}
+
+#avversarie #content{
+    width: 40%;
+    float:right;
+    padding-bottom: 100px;
+}
+
+/* #carriera, #avversarie{
+    height: calc(100vh - 100px);
+} */
+
+#carriera .page{
+    padding: 80px 0;
+    display: flex;
+    flex-direction: column;
+}
+#content-palestra{
+    /* width: 100vw; */
+    justify-content: space-between;
+}
+#content-palestra p{
+    max-width: 60%;
+}
+
+#diconodilei{
+    background-image:linear-gradient(89.95deg, #0C7489 39.05%, #3D1C2B 39.05%, #3D1C2B 98.89%)       
+}
+
+#diconodilei h3{
+    margin-bottom: 0;
+}
+
+#diconodilei .bg-dark{
+    width: 71%;
+    height: 100%;
+    align-items: center;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+#diconodilei .bg-azzurro{
+    width: 29%;
+    padding-top: 100px;
+    color: #fff;
+}
+
+#diconodilei .page{
+    padding: 0;
+    align-items: flex-start;
+}
+
+#diconodilei .column .row{
+    justify-content: space-around;
+    padding-left: 50px;
+}
+
+
+/****************** curiosità *******************/
+#copertina_curiosita{
+    height: 200px;
+    background-color: #D39EB5;
+    margin-top: 100px;
+    padding: 40px 0;
+}
+
+#copertina_curiosita .page{
+    padding: 0;
+    align-items: center;
+}
+
+#nome{
+    background-image: url(Images/curiosita_nome.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+#nome .row, #fuga .row, #libro .row{
+    justify-content: space-between;
+}
+
+#nome p, #fuga p, #libro p{
+    width: 50%;
+}
+
+#fuga{
+    background-image: url(Images/curiosita_fuga.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center; 
+}
+
+#libro{
+    background-image: url(Images/curiosita_libri.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center; 
+}
+
+/****************** gallery ***************/
+#copertina_gallery{
+    height: 200px;
+    background-color: #ECD5DF;
+    margin-top: 100px;
+    padding: 40px 0;
+}
+
+#copertina_gallery .page{
+    padding: 0;
+    align-items: center;
+}
+
+#gallery .row{
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+#gallery .row .column{
+    width: 30%;
+}
+
+#gallery .row .column img{
+    padding-bottom: 20px;
+}
+
+
