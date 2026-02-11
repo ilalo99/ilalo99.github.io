@@ -367,7 +367,7 @@ footer .page .row{
 
 /*********************************** index ***************************/
 section.copertina_home{
-    background: url(images/copertina_home.jpg);
+    background: url(Images/copertina_home.jpg);
     /* width:100vw; */
     height:500px;
     background-size: cover;
@@ -576,7 +576,7 @@ section.copertina_home h1{
 }
 
 #carriera{
-    background-image:url(images/bg_carriera_1.jpg);
+    background-image:url(Images/bg_carriera_1.jpg);
     background-size: cover;
     background-repeat: no-repeat;
     background-position: right;
@@ -587,7 +587,7 @@ section.copertina_home h1{
 }
 
 #avversarie{
-    background-image:url(images/bg_carriera2.jpg);
+    background-image:url(Images/bg_carriera2.jpg);
     background-size: cover;
     background-repeat: no-repeat;
     background-position: right;
