@@ -22,29 +22,6 @@
 
 <body>
     
-    <!--<nav class="navbar navbar-expand-lg bg-body-tertiary">
-        <div class="container-fluid">
-             <a class="navbar-brand" href="#">Navbar</a>
-             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                 <span class="navbar-toggler-icon"></span>
-            </button>
-   
-            <div class="collapse navbar-collapse" id="navbarNav">
-                 <ul class="navbar-nav">
-                    <li class="nav-item">
-                        <a class="nav-link active" aria-current="page" href="#">Chi sono</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#">Portfolio</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#">Contatti</a>
-                    </li>
-                </ul>
-            </div>
-        </div>
-    </nav>-->
-    
     <main>
 
     <section id="hero" class="d-flex flex-column justify-content-center pb-0">
@@ -124,20 +101,16 @@
                          <h2 class="mb-4">Chi sono</h2>
                          <div class="row ">
                             <div class=" col-md-9 order-2 order-md-1">
-                                <p>Mi occupo di <strong>Web design e sviluppo frontend</strong> con un approccio pratico e orientato alla chiarezza. Non mi definisco una persona creativa in senso artistico, ma mi riconosco in un modo di lavorare ordinato, schematico e attento alla struttura.</p>
-                                <p>Ho lavorato per un anno come web designer, occupandomi della progettazione di interfacce e della realizzazione di siti web.<br>Sono una persona curiosa e mi piace imparare cose nuove, soprattutto mettendole in pratica attraverso piccoli progetti e sperimentazioni.</p>
+                                <p>Ho lavorato per un anno come <strong>web designer</strong>, occupandomi della progettazione e dello realizzazione di siti web e e-commerce.<br>Sono una persona curiosa e mi piace imparare cose nuove, lavorando in modo ordinato e attento ai dettagli.</p>
+                                <div class="cta d-flex flex-row mt-5">
+                                <a href="lovison_ilaria_cv.pdf" target="_blank" class="cta-rosa-1 me-4">CV completo</a>
+                                <a href="#portfolio" class="cta-rosa-1 d-flex align-items-center">Portfolio</a>
+                            </div>
                             </div>
                             <div class="mb-5 mb-md-0 col-md-3 order-1 order-md-2 px-md-0 text-center">
                                 <img src="img/ilaria-lovison.png" alt="Ilaria Lovison" class="img-profilo">
                             </div>
                          </div>
-                         <div class="row">
-                            <p>Nel tempo libero gioco in una squadra di pallavolo, esperienza che mi ha insegnato il valore del <strong>lavoro di squadra</strong> e della comunicazione. Mi piace stare all’aria aperta e praticare sport; di recente ho scoperto il turismo lento e i cammini, un modo di vivere il percorso con attenzione e pazienza.</p>
-                            <div class="cta d-flex flex-row mt-5">
-                                <a href="lovison_ilaria_cv.pdf" target="_blank" class="cta-rosa-1 me-4">CV completo</a>
-                                <a href="#portfolio" class="cta-rosa-1 d-flex align-items-center">Portfolio</a>
-                            </div>
-                        </div>
                     </article>
                 </div>
             </div>
@@ -159,18 +132,24 @@
                                 <p class="skill-progetto d-inline-block">CSS</p>
                             </div>
                         </div>
-                        <p>Progettazione e sviluppo da zero del sito web istituzionale per presentare i servizi e i prodotti offerti da TFS Group, seguendo le linee guida stilistiche definite in occasione della creazione del nuovo logo e dell’identità visiva aziendale. Il sito è stato realizzato in HTML con particolare attenzione alla chiarezza della struttura informativa e alla coerenza visiva, valorizzando l’immagine del brand nel contesto digitale e facilitando la scoperta dei servizi di confezionamento, packaging e soluzioni su misura proposte dall’azienda.<br>
-                        Il sito è stato progettato in versione bilingue, italiano e inglese, per garantire una comunicazione efficace anche verso il mercato internazionale.</p>
-                        <div class="text-end m-3">
+                        <div class="mb-3">
                             <a href="https://www.tfs-group.it/" target="_blank" class="link-dettagli">Sito web<img src="img/arrow-right.svg" alt=""></a>
                         </div>
+                        <p>Progettazione e sviluppo del <strong>sito web istituzionale</strong> per presentare i servizi e i prodotti offerti da TFS Group, seguendo le linee guida stilistiche definite in occasione del restyling del logo.
+                            <span class="dots">...</span>
+                            <span class="dettagli">
+                            <br>Il sito è stato realizzato in <strong>HTML</strong>, partendo da una <strong>landing page</strong> con le informazioni generali e i contatti dell'azienda, espandendo poi i contenuti per valorizzare l’immagine del brand e facilitare la scoperta dei servizi proposti.<br>
+                            SI tratta di un <strong>progetto bilingue</strong>, con la possibilità di tradurre contenuti in italiano e inglese, per garantire una comunicazione efficace anche verso il mercato internazionale.
+                            </span>
+                        </p>
+                        <button onclick="readMore(this)" class="btnMore">Leggi di più</button>
                     </div>
                 </div>
 
                 <div class="col-md-6">
                     <div class="progetto">
                         <img src="img/portfolio/cds.jpg" class="w-100 mb-4">
-                        <h4 class="mb-4">Locanda Cà dei Santi – restyling sito web</h4>
+                        <h4 class="mb-4">Locanda Cà dei Santi – restyling</h4>
                          <div class="row d-flex flex-row justify-content-between">
                             <div class="col">
                                 <p class="skill-progetto d-inline-block">UI</p>
@@ -179,11 +158,17 @@
                                 <p class="skill-progetto d-inline-block">Woocommerce</p>
                             </div>
                         </div>
-                        <p>Restyling del sito web di Locanda Cà dei Santi, ristorante con camere, con l’obiettivo di rinnovare l’interfaccia mantenendo coerenza con l’immagine coordinata esistente. Il progetto ha valorizzato l’identità del locale attraverso una struttura più chiara, una gerarchia visiva definita e un’esperienza utente più fluida.<br>
-                       Il sito, sviluppato con WordPress e WooCommerce, presenta i servizi della struttura, il menù del ristorante e integra funzionalità di prenotazione per il soggiorno e di acquisto di pacchetti dedicati all’accesso alla spa, offrendo un’esperienza completa e intuitiva.</p>
-                        <div class="text-end m-3">
+                        <div class="mb-3">
                             <a href="https://locandacadeisanti.com/" target="_blank" class="link-dettagli">Sito web<img src="img/arrow-right.svg" alt=""></a>
                         </div>
+                        <p>Restyling del sito web di Locanda Cà dei Santi, per garantire una presentazione chiara e dettagliata dei servizi offerti dalla struttura e permettere la <strong>prenotazione online</strong> direttamente dal sito.
+                        <span class="dots">...</span>
+                        <span class="dettagli">
+                        <br>L’identità del locale è stata valorizzata attraverso un design elegante e coerente con il brand, supportato da una <strong>gerarchia dei contentui</strong> ben definita, per garantire un’esperienza utente più fluida.<br> 
+                        Il sito, sviluppato con <strong>Wordpress</strong>, presenta la storia e i servizi della struttura, compreso il menù del ristorante, e grazie a <strong>WooCommerce</strong> integra funzionalità di prenotazione per il soggiorno e di acquisto di pacchetti dedicati alla spa.
+                        </span>
+                        </p>
+                         <button onclick="readMore(this)" class="btnMore">Leggi di più</button>
                     </div>
                 </div>
 
@@ -199,12 +184,17 @@
                                 <p class="skill-progetto d-inline-block">Woocommerce</p>
                             </div>
                         </div>
-                        <p>Restyling del sito web cucito.eu, un negozio online dedicato alla vendita di creazioni artigianali, sviluppato mantenendo coerenza con l’immagine del brand esistente e valorizzando l’identità visiva del progetto. Il lavoro ha riguardato l’aggiornamento dell’interfaccia e della struttura delle pagine, per migliorare la presentazione dei prodotti, l’esperienza d’acquisto e la chiarezza dei contenuti, offrendo una navigazione più intuitiva e funzionale per l’utente.<br>
-                        Il sito, sviluppato con WordPress e WooCommerce, integra le funzionalità tipiche di un e-commerce completo, consentendo la gestione del catalogo prodotti, del carrello e del processo di acquisto in modo fluido e affidabile. </p>
-                        <div class="text-end m-3">
+                        <div class="mb-3">
                             <a href="https://cucito.eu/" target="_blank" class="link-dettagli">Sito web<img src="img/arrow-right.svg" alt=""></a>
                         </div>
-                    </div>
+                        <p>Restyling del sito web cucito.eu, un <strong>negozio online</strong> dedicato alla vendita di creazioni artigianali, per offrire una navigazione più intuitiva e funzionale all’utente e al venditore.
+                            <span class="dots">...</span>
+                            <span class="dettagli">
+                                <br>Il negozio è stato trasferito su <strong>Wordpress</strong> e ne sono state aggiornate l’interfaccia e la struttura, per migliorare la presentazione dei prodotti, l’esperienza d’acquisto e la chiarezza dei contenuti. <br>
+                                Il nuovo sito si mantiene però sempre coerente con l’identità visiva del progetto, comunicata anche attraverso i social media del brand.
+                            </p>
+                            <button onclick="readMore(this)" class="btnMore">Leggi di più</button>
+                        </div>
                 </div>
 
                 <div class="col-md-6">
@@ -220,11 +210,17 @@
                                 <p class="skill-progetto d-inline-block">Bootstrap</p>
                             </div>
                         </div>
-                        <p>Restyling del sito web di Edilfranco Mar, impresa edile specializzata in ristrutturazioni e nuove costruzioni, con l’obiettivo di aggiornare l’interfaccia mantenendo coerenza con l’immagine coordinata esistente. Il progetto ha rafforzato l’identità aziendale attraverso una struttura chiara e una comunicazione visiva capace di trasmettere qualità, affidabilità e attenzione al dettaglio.<br>
-                       Il sito, mantenuto responsive per garantire una fruizione ottimale su desktop, tablet e mobile, presenta l’azienda, i servizi offerti e una selezione di case studies, valorizzando i progetti realizzati e le competenze del team.</p>
-                        <div class="text-end m-3">
+                        <div class="mb-3">
                             <a href="https://www.edilfrancomar.it/" target="_blank" class="link-dettagli">Sito web<img src="img/arrow-right.svg" alt=""></a>
                         </div>
+                        <p>Restyling del sito web di Edilfranco Mar, impresa edile specializzata in ristrutturazioni e nuove costruzioni, con l’obiettivo di aggiornare l’interfaccia mantenendo coerenza con l’immagine del brand.
+                            <span class="dots">...</span>
+                            <span class="dettagli">
+                            <br>Il progetto ha rafforzato la comunicazione aziendale attraverso una struttura chiara e un'identità visiva capace di trasmettere qualità, affidabilità e attenzione al dettaglio.<br>
+                       Il sito, sviluppato in HTML con particolare attenzione ad un <strong>design repsonsive</strong>, racconta l’azienda e i servizi offerti. È stata inoltre inserita una selezione di <strong>case studies</strong>, con foto e descrizione dei progetti che valorizzano il lavoro e le competenze del team.
+                    </p>
+                    <button onclick="readMore(this)" class="btnMore">Leggi di più</button>
+                        
                     </div>
                 </div>
 
@@ -242,14 +238,16 @@
                                 <p class="skill-progetto d-inline-block">Prototipazione</p>
                                 <p class="skill-progetto d-inline-block">User testing</p>
                             </div>
-                            
                         </div>
-                        <p>Progettazione e sviluppo di un’applicazione mobile dedicata al tema della sostenibilità, con l’obiettivo di unire produzione di energia pulita e promozione dell’attività fisica. Il concept si basa su attrezzi da palestra capaci di trasformare l’energia meccanica generata dagli utenti in elettricità, monitorata tramite app e convertita in “punti green” per un programma fedeltà, incentivando comportamenti virtuosi e contrastando la sedentarietà.<br>
-                        Il progetto è stato sviluppato secondo i principi dello Human Centered Design, coinvolgendo gli utenti in tutte le fasi: dalla definizione delle user personas alla progettazione dell’architettura dell’informazione tramite card sorting, fino alla realizzazione di wireframe e prototipi su Figma. Test di usabilità e A/B testing hanno guidato l’ottimizzazione dell’interfaccia, garantendo un’esperienza intuitiva, coerente e orientata al coinvolgimento.</p>
-                        <div class="text-end m-3">
+                        <div class="mb-3">
                             <a href="https://www.figma.com/proto/yaVlX1L3jCd4B1inF3qBdS/Wireframe-Mockup?page-id=380%3A2483&node-id=412-3175&viewport=672%2C-218%2C0.14&t=iHsBG9ycwENEhxrw-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=378%3A2924&show-proto-sidebar=1" target="_blank" class="link-dettagli me-3">Prototipo <img src="img/arrow-right.svg" alt=""></a>
-                            
                         </div>
+                        <p>Progettazione e sviluppo di un’<strong>applicazione mobile</strong> dedicata al tema della sostenibilità, con l’obiettivo di unire produzione di energia pulita e promozione dell’attività fisica.
+                            <span class="dots">...</span>
+                            <span class="dettagli">
+                            <br>Il concept si basa su attrezzi da palestra capaci di trasformare l’energia meccanica generata dagli utenti in elettricità, monitorata tramite app e convertita in “punti green” per un programma fedeltà, incentivando comportamenti virtuosi e contrastando la sedentarietà.<br>
+                            Il progetto è stato sviluppato secondo i principi dello <strong>Human Centered Design</strong>, coinvolgendo gli utenti in tutte le fasi: dalla definizione delle user personas alla progettazione dell’architettura dell’informazione tramite <strong>card sorting</strong>, fino alla realizzazione di <strong>wireframe e prototipi su Figma</strong>. <strong>Test di usabilità e A/B testing</strong> hanno guidato l'impostazione dell'architettura dell'informazione e l’ottimizzazione dell’interfaccia, garantendo un’esperienza intuitiva, coerente e orientata al coinvolgimento.</p>
+                        <button onclick="readMore(this)" class="btnMore">Leggi di più</button>
                     </div>
                 </div>
 
@@ -268,13 +266,15 @@
                             </div>
                             
                         </div>
-                        <p>Progettazione e sviluppo di un progetto digitale nato in risposta a due obiettivi dell’Agenda 2030 dell’Organizzazione delle Nazioni Unite: l’Obiettivo 2 e l’Obiettivo 15, legati alla sicurezza alimentare e alla tutela degli ecosistemi terrestri. UnderGrowing propone un sistema di serre sotterranee pensate per rendere possibile la coltivazione in contesti climatici estremi o con suoli non fertili.<br>
-                        Il progetto ha incluso la definizione dell’identità visiva (logo, moodboard, palette e atomic design), la realizzazione di wireframe e mockup per mobile e desktop e il successivo sviluppo in codice, con l’obiettivo di costruire un’esperienza coerente, funzionale e visivamente riconoscibile.</p>
-                        <div class="text-end m-3">
-                            <a href="https://www.canva.com/design/DAGY-liykxQ/Hyc-ReAIUgEo6aCH8FREaw/view?utm_content=DAGY-liykxQ&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h415fa65ab4" class="link-dettagli me-3">Progetto <img src="img/arrow-right.svg" alt=""></a>
-                            <a cl href="https://github.com/ilalo99/ilalo99.github.io/tree/ceb89e1c544f1eb34d834ae19cd39121f3a93c74/nadia" class="link-dettagli me-3">Codice <img src="img/arrow-right.svg" alt=""></a>
-                            <a href="nadia/index.html" class="link-dettagli">Sito <img src="img/arrow-right.svg" alt=""></a>
+                         <div class="mb-3">
+                            <a href="https://www.figma.com/design/BGRIV0pGiZLt0X2dymn7ow/UnderGrowing?node-id=811-9663&t=ft7oWnfbBDSXPDe4-1" class="link-dettagli me-3">Progetto <img src="img/arrow-right.svg" alt=""></a>
                         </div>
+                        <p>Progetto digitale in risposta a due obiettivi dell’Agenda 2030 dell’Organizzazione delle Nazioni Unite: l’Obiettivo 2 e l’Obiettivo 15, legati alla sicurezza alimentare e alla tutela degli ecosistemi terrestri.
+                            <span class="dots">...</span>
+                            <span class="dettagli">
+                            <br>UnderGrowing propone un sistema di serre sotterranee, pensate per rendere possibile la coltivazione in contesti climatici estremi o con suoli non fertili.<br>
+                        Il progetto ha incluso la definizione dell’<strong>identità visiva</strong> (logo, moodboard, palette e atomic design), la realizzazione di <strong>wireframe e mockup</strong> per mobile e desktop e il successivo <strong>sviluppo in codice</strong>, con l’obiettivo di costruire un’esperienza coerente, funzionale e visivamente riconoscibile.</p>
+                       <button onclick="readMore(this)" class="btnMore">Leggi di più</button>
                     </div>
                 </div>
 
@@ -291,15 +291,17 @@
                                 <p class="skill-progetto d-inline-block">HTML</p>
                                 <p class="skill-progetto d-inline-block">CSS</p>
                             </div>
-                            
                         </div>
-                        <p>Progettazione e sviluppo di un sito web dedicato a una figura femminile di grande rilevanza storica, artistica o scientifica.<br>
-                        Il progetto si basa su un sistema grafico coordinato, pensato per garantire coerenza visiva e riconoscibilità su tutte le pagine. Il sito è stato progettato per la fruizione su desktop e laptop, con particolare attenzione alla struttura visiva e alla chiarezza dei contenuti.</p>
-                        <div class="text-end m-3">
+                         <div class="mb-3">
                             <a href="https://www.canva.com/design/DAGY-liykxQ/Hyc-ReAIUgEo6aCH8FREaw/view?utm_content=DAGY-liykxQ&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h415fa65ab4" class="link-dettagli me-3">Progetto <img src="img/arrow-right.svg" alt=""></a>
                             <a cl href="https://github.com/ilalo99/ilalo99.github.io/tree/ceb89e1c544f1eb34d834ae19cd39121f3a93c74/nadia" class="link-dettagli me-3">Codice <img src="img/arrow-right.svg" alt=""></a>
                             <a href="nadia/index.html" class="link-dettagli">Sito <img src="img/arrow-right.svg" alt=""></a>
                         </div>
+                        <p>Progettazione e sviluppo di un <strong>sito web</strong> dedicato a una figura femminile di grande rilevanza storica, artistica o scientifica.
+                            <span class="dots">...</span>
+                            <span class="dettagli">
+                            <br>Il progetto si basa su un <strong>sistema grafico coordinato</strong>, pensato per garantire coerenza visiva e riconoscibilità su tutte le pagine. Il sito è stato progettato e realizzato per la fruizione su <strong>desktop e laptop</strong>, con particolare attenzione alla struttura visiva e alla chiarezza dei contenuti.</p>
+                            <button onclick="readMore(this)" class="btnMore">Leggi di più</button>
                     </div>
                 </div>
                 
@@ -317,11 +319,12 @@
                                  <p class="skill-progetto d-inline-block">Bootstrap</p>
                             </div>
                         </div>
-                        <p>Progettazione e sviluppo di un sito web per un’agenzia di comunicazione.<br>
-                        Il progetto ha incluso la definizione dell’identità grafica e la realizzazione di wireframe e mockup, con l’obiettivo di costruire un linguaggio visivo coerente e riconoscibile. Il sito è stato sviluppato con un approccio responsive, ottimizzato per la visualizzazione su desktop, tablet e mobile.</p>
-                        <!--<div class="text-end m-3">
-                            <a href="https://www.canva.com/design/DAGY-liykxQ/Hyc-ReAIUgEo6aCH8FREaw/view?utm_content=DAGY-liykxQ&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h415fa65ab4" class="link-dettagli">Progetto <img src="img/arrow-right.svg" alt=""></a>
-                        </div>-->
+                        <p>Progettazione e sviluppo di un sito web per un’immaginaria agenzia di comunicazione.
+                            <span class="dots">...</span>
+                            <span class="dettagli">
+                            <br>
+                        Il progetto ha incluso la <strong>definizione dell’identità grafica</strong> e la realizzazione di <strong>wireframe e mockup</strong>, con l’obiettivo di costruire un linguaggio visivo coerente e riconoscibile. Il sito è stato sviluppato con un approccio responsive, ottimizzato per la visualizzazione su desktop, tablet e mobile.</p>
+                        <button onclick="readMore(this)" class="btnMore">Leggi di più</button>
                     </div>
                 </div>                
             </div>
@@ -341,14 +344,16 @@
             <div class="col-md-3">
                 <p><strong>Linkedin: </strong><a href="https://www.linkedin.com/in/ilaria-lovison-925253204/">Ilaria Lovison</a></p>
             </div>
-            <div class="col-md-3">
+            <!--<div class="col-md-3">
                 <p><strong>Github: </strong> <a href="https://github.com/ilalo99/">ilalo99</a></p>
-            </div>
+            </div>-->
         </div>
     </div>
 </footer>
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+<script src="script.js"></script>
 
 </body>
 </html>
