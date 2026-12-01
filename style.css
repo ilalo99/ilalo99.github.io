@@ -84,7 +84,7 @@ h4{
   font-style: italic;
 }
 
-/***********c cta **********/
+/*********** cta **********/
 .cta, .cta a{
     text-transform: uppercase;
     font-size: 1.3rem;
@@ -124,6 +124,34 @@ h4{
 .cta-rosa-1:nth-of-type(2):hover{
     border-radius: 40px 20px 30px 20px;
 
+}
+
+/*********. lingua. ********/
+.language-switch {
+    position: absolute;
+    top: 25px;
+    right: 5%;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    font-weight: 500;
+    z-index: 10;
+}
+
+.language-switch a {
+    text-decoration: none;
+    color: #777;
+    transition: color 0.3s ease;
+}
+
+.language-switch a:hover,
+.language-switch a.active {
+    color: var(--rosa-scuro);
+}
+
+.language-switch a.active {
+    font-weight: 700;
 }
 
 
